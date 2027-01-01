@@ -1448,6 +1448,7 @@
       <animate attributeName="fill" values="#9be9a8;#9be9a8;#ebedf0;#ebedf0;#9be9a8" keyTimes="0;0.88097;0.88197;0.94;1" dur="53s" repeatCount="indefinite"/>
     </rect>
     <rect class="cell level-0" x="772" y="98" width="10" height="10" rx="2">
+      <title>No contributions on January 1, 2027</title>
     </rect>
     <rect class="cell level-0" x="772" y="112" width="10" height="10" rx="2">
     </rect>
